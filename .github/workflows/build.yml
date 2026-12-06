@@ -31,4 +31,5 @@ jobs:
         with:
           name: esmefamil-apk
           path: app/build/outputs/apk/debug/*.apk
-
+env:
+  
